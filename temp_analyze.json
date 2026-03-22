@@ -1,0 +1,1 @@
+{"input":"<script>alert(\"xss\")</script>","url":"/search"}
